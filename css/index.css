@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.Line{
+    background-color: #dedcd4 ;
+    width: 25%;
+    height: 3px;
+}
+.Line2{
+    background-color: #edebe4 ;
+    width: 90%;
+    height: 3px;
+}
+.small_line{
+    background-color: #504e49 ;
+    width: 90px;
+    height: 3px;
+}

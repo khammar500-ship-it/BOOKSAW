@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <title>BOOK</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-md bg-body-tertiary">
+            <div class="container-fluid ">
+                <a class="navbar-brand fs-2 " href="#">BOOKSAW</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                    MENU
+                </button>
+                <div class="collapse navbar-collapse " id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active text-warning" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">FEATUREB</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">POPULAR</a>
+                        </li>
+                </div>
+            </div>
+        </nav>
+        <section id="carouselExample" class="carousel slide my-4">
+
+            <div class="carousel-inner">
+
+                <!-- slide 1 -->
+                <div class="carousel-item active">
+                    <div class="container">
+                        <div class="row align-items-center justify-content-around">
+
+                            <div class="col-md-5 col-10">
+                                <h1 class="my-4 display-3 fw-bold">Life Of The Wild</h1>
+
+                                <p class="fs-5 fw-light">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                    Fuga maxime incidunt quasi perspiciatis voluptates.
+                                </p>
+
+                                <button class="btn btn-outline-warning my-3">
+                                    Read More ➜
+                                </button>
+                            </div>
+
+                            <div class="col-md-5 col-10 mt-4 mt-md-0">
+                                <img src="img/main-banner1.jpg" class="img-fluid" alt="photo1">
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- slide 2 -->
+                <div class="carousel-item">
+                    <div class="container">
+                        <div class="row align-items-center justify-content-around">
+
+                            <div class="col-md-5 col-10">
+                                <h1 class="my-4 display-3 fw-bold">Life Of The Wild</h1>
+
+                                <p class="fs-5 fw-light">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                    Fuga maxime incidunt quasi perspiciatis voluptates.
+                                </p>
+
+                                <button class="btn btn-outline-warning my-3">
+                                    Read More ➜
+                                </button>
+                            </div>
+
+                            <div class="col-md-5 col-10 mt-4 mt-md-0">
+                                <img src="img/main-banner2.jpg" class="img-fluid" alt="photo2">
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <!-- buttons -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon bg-secondary"></span>
+
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+
+                <span class="carousel-control-next-icon bg-secondary"></span>
+
+            </button>
+
+        </section>
+    </header>
+    <main class="p-0">
+        <section class="bg-light row  w-100 my-5 g-0 py-5">
+            <div class="container-fluid col-lg-2 col-md-4 col-8 mt-3">
+                <img class="img-fluid container-fluid mt-1" src="img/client-image1.png" alt="">
+            </div>
+            <div class="container-fluid col-lg-2 col-md-4 col-8 my-3">
+                <img class="img-fluid container-fluid" src="img/client-image2.png" alt="">
+            </div>
+            <div class="container-fluid col-lg-2 col-md-4 col-8 my-3">
+                <img class="img-fluid container-fluid" src="img/client-image3.png" alt="">
+            </div>
+            <div class="container-fluid col-lg-2 col-md-4 col-8 my-3">
+                <img class="img-fluid container-fluid" src="img/client-image4.png" alt="">
+            </div>
+            <div class="container-fluid col-lg-2 col-md-4 col-8 mb-2">
+                <img class=" img-fluid container-fluid" src="img/client-image5.png" alt="">
+            </div>
+        </section>
+        <section class="text-center">
+            <p class="text-light-emphasis">SOME QUALITY ITEMS</p>
+            <div class="d-flex justify-content-around mt-4">
+                <div class="Line mt-4"></div>
+                <h1>Featured Books</h1>
+                <div class="Line mt-4"></div>
+            </div>
+            <!--FeaturedDiv has a elementin js-->
+            <div class="FeaturedDiv row  w-100 my-4 g-0 py-5"></div>
+            <div class="Line2 container"></div>
+            <button class="btn btn-outline-warning float-end mb-5 m-2">VIEW ALL PRODUCTS ➜</button>
+        </section>
+        <section class="showBestSellingBooks"></section>
+        <section class="my-5">
+            <p class="text-center text-light-emphasis">SOME QUALITY ITEMS</p>
+            <div class="container d-flex justify-content-between my-5">
+                <div class="Line mt-4"></div>
+                <h1>PopularBooks</h1>
+                <div class="Line mt-4 "></div>
+            </div>
+            <div class="container g-0">
+                <nav class="mx-auto ">
+                    <ul class="navbar-nav  mb-2 mb-lg-0 d-md-flex flex-md-row justify-content-center">
+                        <li class="nav-item text-center p-2"><a class="nav-link active fw-bold " href="">AllGenere</a>
+                        </li>
+                        <li class="nav-item text-center p-3"><a class="nav-link " href="">Business</a> </li>
+                        <li class="nav-item text-center p-3"><a class="nav-link " href="">Technology</a> </li>
+                        <li class="nav-item text-center p-3"><a class="nav-link " href="">Romantic</a> </li>
+                        <li class="nav-item text-center p-3"><a class="nav-link " href="">Adventure</a> </li>
+                        <li class="nav-item text-center p-3"><a class="nav-link " href="">Fictional</a> </li>
+                    </ul>
+                </nav>
+            </div>
+            <!--FeaturedDiv has a elementin js-->
+            <div class="popularDiv row w-100 my-4 g-0 py-5">
+
+            </div>
+        </section>
+        <section class="py-5 bg-light">
+            <div class="container my-3">
+
+                <div class="row justify-content-center text-center">
+
+                    <div class="col-lg-8 my-2">
+
+                        <h2 class="fw-bold mb-3">Subscribe to our Newsletter</h2>
+                        <p class="text-muted mb-4">
+                            Get the latest updates, offers and news directly in your inbox.
+                        </p>
+
+                        <div class="input-group input-group-lg shadow-sm">
+                            <input type="email" class="form-control border-end-0 bg-light"
+                                placeholder="Enter your email">
+
+                            <button class="btn btn-dark px-4" type="button">
+                                Send
+                            </button>
+                        </div>
+
+                        <small class="text-muted d-block my-3">
+                            We respect your privacy. No spam.
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        <section calss="part6 my-5 w-100">
+            <div class="container py-5">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6">
+                        <img src="img/logo.png" alt="photo-nav" class="photo-nav ms-4 mb-5 ms-5">
+                        <p class="w-75 text-center lh-lg">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad
+                            sint voluptatem odio deserunt sunt fugit omnis quia a quis.
+                            Blanditiis magnam nisi culpa saepe assumenda repudiandae reiciendis inventore amet
+                            doloribus.
+                        </p>
+                    </div>
+                    <div class="col-lg-8 col-md-12 d-felx row text-center">
+                        <div class="col-lg-3 col-md-3">
+                            <h2 class="mb-5">About Us</h2>
+                            <ul class="list-unstyled">
+                                <li class="my-3">Vision</li>
+                                <li class="my-3">articals</li>
+                                <li class="my-3">careers</li>
+                                <li class="my-3">service terms</li>
+                                <li class="my-3">donate</li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-3 col-md-3">
+                            <h2 class="mb-5">Discover</h2>
+                            <ul class="list-unstyled">
+                                <li class="my-3">Home</li>
+                                <li class="my-3">Books</li>
+                                <li class="my-3">Authors</li>
+                                <li class="my-3">Subjects</li>
+                                <li class="my-3">Advanced Search</li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-3 col-md-3">
+                            <h2 class="mb-5">My Account</h2>
+                            <ul class="list-unstyled">
+                                <li class="my-3">Sign in</li>
+                                <li class="my-3">View Wishtist</li>
+                                <li class="my-3">Track My Order</li>
+                                <li class="my-3">View Cart</li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-3 col-md-3">
+                            <h2 class="mb-5">Help</h2>
+                            <ul class="list-unstyled">
+                                <li class="my-3">Help center</li>
+                                <li class="my-3">Report a problem</li>
+                                <li class="my-3">Suggesting edits</li>
+                                <li class="my-3">Conatct us</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="row text-center g-0 my-5">
+        <div class="col-md-6 col-12 py-2">
+            <p>© 2022 All Gights reversed . Free HTML Template by TemplatesJungle© </p>
+        </div>
+        <div class="col-md-6 col-12 py-2">
+            <i class="fs-4 px-3 bi bi-facebook"></i>
+            <i class="fs-4 px-3 bi bi-twitter"></i>
+            <i class="fs-4 px-3 bi bi-youtube"></i>
+            <i class="fs-4 px-3 bi bi-behance"></i>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
